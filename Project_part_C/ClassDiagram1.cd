@@ -1,0 +1,132 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Project_part_C.Concert">
+    <Position X="0.75" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAIAAAAgACABBAAAhAAAAAACAEABAgAAAAAAiQA=</HashCode>
+      <FileName>Concert.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Band" />
+    </ShowAsAssociation>
+    <ShowAsCollectionAssociation>
+      <Property Name="Goers" />
+    </ShowAsCollectionAssociation>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="Project_part_C.Goer">
+    <Position X="3" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAABAAAAACAEAIAAQAQAACAEAAAAAAAAAAAAA=</HashCode>
+      <FileName>Goer.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Ticket" />
+    </ShowAsAssociation>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="Project_part_C.Ticket">
+    <Position X="5.25" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAQAAEAAAAAAAAAAAgAAAEAAAAAAAAA=</HashCode>
+      <FileName>Ticket.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="Project_part_C.Band">
+    <Position X="2.75" Y="11.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAAIAAARAAIAAAEAAAAAAAAAAAAA=</HashCode>
+      <FileName>Band.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="Project_part_C.Adult">
+    <Position X="7.5" Y="6.5" Width="1.5" />
+    <InheritanceLine Type="Project_part_C.Goer" ManuallyRouted="true">
+      <Path>
+        <Point X="4.25" Y="6.5" />
+        <Point X="4.25" Y="6.142" />
+        <Point X="8.25" Y="6.142" />
+        <Point X="8.25" Y="6.5" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAABAAQAAAAEAIAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Adult.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Project_part_C.Child">
+    <Position X="9.25" Y="6.5" Width="1.5" />
+    <InheritanceLine Type="Project_part_C.Goer" FixedToPoint="true">
+      <Path>
+        <Point X="3.594" Y="6.5" />
+        <Point X="3.594" Y="6.125" />
+        <Point X="9.938" Y="6.125" />
+        <Point X="9.938" Y="6.5" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAABAAQAAAAEAIAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Child.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Project_part_C.Pensioner">
+    <Position X="11" Y="6.5" Width="1.5" />
+    <InheritanceLine Type="Project_part_C.Goer" FixedToPoint="true">
+      <Path>
+        <Point X="3.922" Y="6.5" />
+        <Point X="3.922" Y="6.125" />
+        <Point X="11.812" Y="6.125" />
+        <Point X="11.812" Y="6.5" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAABAAQAAAAEAIAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Pensioner.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="Project_part_C.IBand">
+    <Position X="4.75" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAABAAIAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>IBand.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="Project_part_C.IConcert">
+    <Position X="0.75" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAIAAAAAACABAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>IConcert.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="Project_part_C.IGoer">
+    <Position X="2.75" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAABAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>IGoer.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="Project_part_C.IInformable">
+    <Position X="6.75" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAA=</HashCode>
+      <FileName>IInformable.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Delegate Name="SoldOut">
+    <Position X="2.75" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAgACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Concert.cs</FileName>
+    </TypeIdentifier>
+  </Delegate>
+  <Delegate Name="Project_part_C.TicketPrinter">
+    <Position X="0.75" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAIAAA=</HashCode>
+      <FileName>Ticket.cs</FileName>
+    </TypeIdentifier>
+  </Delegate>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
